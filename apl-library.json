@@ -1,20 +1,20 @@
 {
-  "name": "pmtiles",
-  "package": "pmtiles",
-  "version": "1.0.0",
-  "title": "مكتبة pmtiles — مكتبة pmtiles للغة APL للغة APL",
-  "description": "مكتبة pmtiles للغة APL. كلمات عربية للغة APL تلف حزمة pmtiles.",
-  "entry": "pmtiles_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pmtiles"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pmtiles"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pmtiles"
+ "name": "pmtiles",
+ "package": "pmtiles",
+ "version": "1.0.0",
+ "title": "مكتبة pmtiles للغة APL",
+ "description": "مكتبة pmtiles للغة APL. كلمات عربية للغة APL تلف حزمة pmtiles.",
+ "entry": "pmtiles_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pmtiles"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pmtiles"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pmtiles"
 }
