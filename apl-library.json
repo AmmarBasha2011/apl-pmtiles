@@ -3,7 +3,7 @@
  "package": "pmtiles",
  "version": "1.0.0",
  "title": "مكتبة pmtiles للغة APL",
- "description": "مكتبة pmtiles للغة APL. كلمات عربية للغة APL تلف حزمة pmtiles.",
+ "description": "قراءة أرشيفات بلاطات الخرائط وكتابتها بأسماء عربية: التحويل والقراءة.",
  "entry": "pmtiles_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
