@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pmtiles للغة APL
 
 مكتبة pmtiles للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pmtiles`.
